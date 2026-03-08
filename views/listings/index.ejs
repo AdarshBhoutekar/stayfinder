@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelWithMe</title>
+</head>
+<body>
+    <h1>All Listings</h1>
+    <form method="GET" action="/listings/new">
+        <button> Create New Listing</button>
+    </form>
+    <ul>
+        <% for(let item of allListing){ %>
+            <li>
+                <a href="/listings/<%= item._id %>">
+                    <%= item.title %>
+                </a>
+            </li>
+        <% } %>
+    </ul>
+
+</body>
+</html>
